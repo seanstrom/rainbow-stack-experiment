@@ -4,6 +4,54 @@
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
       "last_modified": "2025-08-24T11:35:28Z",
       "resolved": "github:NixOS/nixpkgs/6b0b1559e918d4f7d1df398ee1d33aeac586d4d6?lastModified=1756035328&narHash=sha256-vC7SslUBCtdT3T37ZH3PLIWYmTkSeppL5BJJByUjYCM%3D"
+    },
+    "mise@latest": {
+      "last_modified": "2025-08-08T08:05:48Z",
+      "resolved": "github:NixOS/nixpkgs/a3f3e3f2c983e957af6b07a1db98bafd1f87b7a1#mise",
+      "source": "devbox-search",
+      "version": "2025.8.6",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/nnhr9arv6p3whvdzc7xvkifi9zvkj2d8-mise-2025.8.6",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/nnhr9arv6p3whvdzc7xvkifi9zvkj2d8-mise-2025.8.6"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/szp56d7i8360b8r0s64fskb052vkr6wm-mise-2025.8.6",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/szp56d7i8360b8r0s64fskb052vkr6wm-mise-2025.8.6"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/skik69gqc1kadavrd3hkhja8qmwl6n2f-mise-2025.8.6",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/skik69gqc1kadavrd3hkhja8qmwl6n2f-mise-2025.8.6"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/7kxwlzg2dn4pa6ngif1hl7lcxsjpvibq-mise-2025.8.6",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/7kxwlzg2dn4pa6ngif1hl7lcxsjpvibq-mise-2025.8.6"
+        }
+      }
     }
   }
 }
