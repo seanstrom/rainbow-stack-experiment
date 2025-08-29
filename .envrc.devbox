@@ -1,0 +1,4 @@
+use_devbox() {
+    watch_file devbox.json devbox.lock
+    eval "$(devbox shellenv --init-hook --install --no-refresh-alias --omit-nix-env)"
+}
