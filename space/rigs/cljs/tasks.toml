@@ -1,0 +1,7 @@
+[shadow-cljs-watch-app]
+description = "Compile and watch the Shadow-CLJS app build"
+env.CLJS_SRC = "{{env.SPACE}}/src"
+env.CLJS_DIST = "{{env.RIGS}}/cljs/dist"
+env.CLJS_DIST_APP = "{{env.CLJS_DIST}}/app"
+dir = "{{vars.RIGS}}/cljs"
+run = "npx shadow-cljs watch app"

@@ -1,0 +1,11 @@
+{
+  "name": "template",
+  "version": "0.0.0",
+  "type": "module",
+  "imports": {
+    "#cljs/*": "./rigs/cljs/dist/*"
+  },
+  "devDependencies": {
+    "shadow-cljs": "^3.2.0"
+  }
+}

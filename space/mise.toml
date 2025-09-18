@@ -1,0 +1,8 @@
+[task_config]
+includes = [
+    "rigs/cljs/tasks.toml"
+]
+
+[vars]
+SPACE = "{{env.SPACE}}"
+RIGS = "{{env.RIGS}}"
