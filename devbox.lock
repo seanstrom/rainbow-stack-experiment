@@ -437,6 +437,54 @@
           "store_path": "/nix/store/m4yh3mhpvvsiw6prbd1w269dvxxnjk47-temurin-bin-21.0.7"
         }
       }
+    },
+    "usage@2.1.1": {
+      "last_modified": "2025-07-28T17:09:23Z",
+      "resolved": "github:NixOS/nixpkgs/648f70160c03151bc2121d179291337ad6bc564b#usage",
+      "source": "devbox-search",
+      "version": "2.1.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1xm93f5i2imn6ysg05c0z8j6kqdym145-usage-2.1.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1xm93f5i2imn6ysg05c0z8j6kqdym145-usage-2.1.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/m0g8vjghznd522h51lxzlmb5dk29i1fl-usage-2.1.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/m0g8vjghznd522h51lxzlmb5dk29i1fl-usage-2.1.1"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/wj467kfyldpva005k3jj61da2m5r9spm-usage-2.1.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/wj467kfyldpva005k3jj61da2m5r9spm-usage-2.1.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/h4qjh9np30xpd53myqr8zhlh92ixizcx-usage-2.1.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/h4qjh9np30xpd53myqr8zhlh92ixizcx-usage-2.1.1"
+        }
+      }
     }
   }
 }
