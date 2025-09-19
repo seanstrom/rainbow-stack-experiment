@@ -1,0 +1,5 @@
+[vite-dev]
+description = "Serve dev build of app with Vite"
+env.VITE_ENTRY = "{{env.SPACE}}/public/"
+dir = "{{vars.RIGS}}/vite"
+run = "npx vite --config vite.config.js --port 4130 --host 0.0.0.0 $VITE_ENTRY"

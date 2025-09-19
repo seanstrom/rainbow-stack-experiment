@@ -1,7 +1,8 @@
 [task_config]
 includes = [
     "rigs/cljs/tasks.toml",
-    "rigs/squint/tasks.toml"
+    "rigs/squint/tasks.toml",
+    "rigs/vite/tasks.toml"
 ]
 
 [vars]
