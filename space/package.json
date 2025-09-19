@@ -3,9 +3,11 @@
   "version": "0.0.0",
   "type": "module",
   "imports": {
-    "#cljs/*": "./rigs/cljs/dist/*"
+    "#cljs/*": "./rigs/cljs/dist/*",
+    "#squint/*": "./rigs/squint/dist/*"
   },
   "devDependencies": {
-    "shadow-cljs": "^3.2.0"
+    "shadow-cljs": "^3.2.0",
+    "squint-cljs": "^0.8.153"
   }
 }

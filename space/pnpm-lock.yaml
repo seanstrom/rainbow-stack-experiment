@@ -11,6 +11,9 @@ importers:
       shadow-cljs:
         specifier: ^3.2.0
         version: 3.2.0
+      squint-cljs:
+        specifier: ^0.8.153
+        version: 0.8.153
 
 packages:
 
@@ -23,6 +26,10 @@ packages:
   buffer@6.0.3:
     resolution: {integrity: sha512-FTiCpNxtwiZZHEZbcbTIcZjERVICn9yq/pDFkTl95/AxzD1naBctN7YO68riM/gLSDY7sdrMby8hofADYuuqOA==}
 
+  chokidar@4.0.3:
+    resolution: {integrity: sha512-Qgzu8kfBvo+cA4962jnP1KkS6Dop5NS6g7R5LFYJr4b8Ub94PPQXUksCw9PvXoeXPRRddRNC5C1JQUR2SMGtnA==}
+    engines: {node: '>= 14.16.0'}
+
   ieee754@1.2.1:
     resolution: {integrity: sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==}
 
@@ -33,6 +40,10 @@ packages:
   process@0.11.10:
     resolution: {integrity: sha512-cdGef/drWFoydD1JsMzuFf8100nZl+GT+yacc2bEced5f9Rjk4z+WtFUTBu9PhOi9j/jfmBPu0mMEY4wIdAF8A==}
     engines: {node: '>= 0.6.0'}
+
+  readdirp@4.1.2:
+    resolution: {integrity: sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg==}
+    engines: {node: '>= 14.18.0'}
 
   readline-sync@1.4.10:
     resolution: {integrity: sha512-gNva8/6UAe8QYepIQH/jQ2qn91Qj0B9sYjMBBs3QOB8F2CXcKgLxQaJRP76sWVRQt+QU+8fAkCbCvjjMFu7Ycw==}
@@ -52,6 +63,10 @@ packages:
   source-map@0.6.1:
     resolution: {integrity: sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==}
     engines: {node: '>=0.10.0'}
+
+  squint-cljs@0.8.153:
+    resolution: {integrity: sha512-9/NQv37UCBMklxCa9I+RKOb8UcaVGzU5w81ddEicrNpXIJihHS3iRVVpYJx0KQQZWFJzuTSjik2K0VJiAaNiDQ==}
+    hasBin: true
 
   which@5.0.0:
     resolution: {integrity: sha512-JEdGzHwwkrbWoGOlIHqQ5gtprKGOenpDHpxE9zVR1bWbOtYRyPPHMe9FaP6x61CmNaTThSkb0DAJte5jD+DmzQ==}
@@ -81,11 +96,17 @@ snapshots:
       base64-js: 1.5.1
       ieee754: 1.2.1
 
+  chokidar@4.0.3:
+    dependencies:
+      readdirp: 4.1.2
+
   ieee754@1.2.1: {}
 
   isexe@3.1.1: {}
 
   process@0.11.10: {}
+
+  readdirp@4.1.2: {}
 
   readline-sync@1.4.10: {}
 
@@ -110,6 +131,10 @@ snapshots:
       source-map: 0.6.1
 
   source-map@0.6.1: {}
+
+  squint-cljs@0.8.153:
+    dependencies:
+      chokidar: 4.0.3
 
   which@5.0.0:
     dependencies:

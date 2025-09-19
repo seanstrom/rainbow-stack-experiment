@@ -1,0 +1,4 @@
+[squint-cljs-watch-example]
+description = "Compile and watch the Squint-CLJS build"
+dir = "{{vars.RIGS}}/squint"
+run = "npx squint watch example.squint"
