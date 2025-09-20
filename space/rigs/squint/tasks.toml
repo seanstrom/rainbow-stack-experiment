@@ -1,4 +1,15 @@
+[squint-cljs-build-example]
+description = "Compile the Squint-CLJS build"
+dir = "{{vars.RIGS}}/squint"
+run = "npx squint compile"
+
 [squint-cljs-watch-example]
 description = "Compile and watch the Squint-CLJS build"
 dir = "{{vars.RIGS}}/squint"
-run = "npx squint watch example.squint"
+run = "npx squint watch"
+
+[squint-cljs-clean]
+description = "Clear all Squint-CLJS dist files"
+dir = "{{vars.RIGS}}/squint/dist"
+env.SQUINT_DIST = "{{env.RIGS}}/squint/dist"
+run = "sh {{env.SPACE}}/scripts/clean-dist.sh $SQUINT_DIST"

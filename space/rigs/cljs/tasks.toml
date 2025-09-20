@@ -1,7 +1,17 @@
+[shadow-cljs-build-app]
+description = "Compile the Shadow-CLJS build"
+dir = "{{vars.RIGS}}/cljs"
+env = { _.file = ["tasks.env"] }
+run = "npx shadow-cljs compile app"
+
 [shadow-cljs-watch-app]
 description = "Compile and watch the Shadow-CLJS app build"
-env.CLJS_SRC = "{{env.SPACE}}/src"
-env.CLJS_DIST = "{{env.RIGS}}/cljs/dist"
-env.CLJS_DIST_APP = "{{env.CLJS_DIST}}/app"
 dir = "{{vars.RIGS}}/cljs"
+env = { _.file = ["tasks.env"] }
 run = "npx shadow-cljs watch app"
+
+[shadow-cljs-clean]
+description = "Clear all Shadow-CLJS dist files"
+dir = "{{vars.RIGS}}/cljs/dist"
+env = { _.file = ["tasks.env"] }
+run = "sh {{env.SPACE}}/scripts/clean-dist.sh $CLJS_DIST"
